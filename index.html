@@ -3,620 +3,618 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>2026年高客单价副业赚钱攻略</title>
+    <title>2026年高客单价副业赚钱攻略 - 小红书精选</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
+        body { font-family: 'Noto Sans SC', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .gradient-bg-2 { background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); }
+        .gradient-bg-3 { background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); }
+        .gradient-bg-4 { background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); }
+        .gradient-bg-5 { background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); }
+        .card-hover { transition: all 0.3s ease; }
+        .card-hover:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(0,0,0,0.15); }
+        .income-badge { background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); }
+        .tag { transition: all 0.2s; }
+        .tag:hover { transform: scale(1.05); }
+        .category-icon { font-size: 2rem; }
+        .scroll-container { max-height: 600px; overflow-y: auto; }
+        .scroll-container::-webkit-scrollbar { width: 6px; }
+        .scroll-container::-webkit-scrollbar-track { background: #f1f1f1; }
+        .scroll-container::-webkit-scrollbar-thumb { background: #888; border-radius: 3px; }
+        .project-card { border-left: 4px solid #667eea; }
+        .project-card:hover { border-left-color: #f5576c; }
+        .animate-float { animation: float 3s ease-in-out infinite; }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
         }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            min-height: 100vh;
-            padding: 20px;
-        }
-
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        header {
-            text-align: center;
-            padding: 60px 20px;
-            color: white;
-        }
-
-        header h1 {
-            font-size: 3em;
-            margin-bottom: 20px;
-            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
-        }
-
-        header p {
-            font-size: 1.3em;
-            opacity: 0.9;
-        }
-
-        .update-time {
-            background: rgba(255,255,255,0.2);
-            display: inline-block;
-            padding: 10px 25px;
-            border-radius: 25px;
-            margin-top: 20px;
-            font-size: 0.95em;
-        }
-
-        .category {
-            background: white;
-            border-radius: 20px;
-            margin-bottom: 30px;
-            overflow: hidden;
-            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
-        }
-
-        .category-header {
-            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
-            color: white;
-            padding: 25px 30px;
-        }
-
-        .category-header h2 {
-            font-size: 1.8em;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .category-header .icon {
-            font-size: 1.3em;
-        }
-
-        .projects {
-            padding: 30px;
-        }
-
-        .project-card {
-            background: #f8f9fa;
-            border-radius: 15px;
-            padding: 25px;
-            margin-bottom: 20px;
-            border-left: 5px solid #667eea;
-            transition: transform 0.3s, box-shadow 0.3s;
-        }
-
-        .project-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
-        }
-
-        .project-card:last-child {
-            margin-bottom: 0;
-        }
-
-        .project-title {
-            font-size: 1.4em;
-            color: #333;
-            margin-bottom: 15px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .tag {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            padding: 4px 12px;
-            border-radius: 15px;
-            font-size: 0.75em;
-            font-weight: bold;
-        }
-
-        .tag.high-value {
-            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
-        }
-
-        .tag.beginner {
-            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
-        }
-
-        .project-desc {
-            color: #666;
-            line-height: 1.8;
-            margin-bottom: 15px;
-        }
-
-        .project-meta {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 15px;
-            margin-top: 15px;
-        }
-
-        .meta-item {
-            background: white;
-            padding: 8px 15px;
-            border-radius: 20px;
-            font-size: 0.9em;
-            color: #555;
-            display: flex;
-            align-items: center;
-            gap: 5px;
-        }
-
-        .meta-item .label {
-            color: #999;
-        }
-
-        .meta-item .value {
-            color: #667eea;
-            font-weight: bold;
-        }
-
-        .tips-section {
-            background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
-            border-radius: 20px;
-            padding: 40px;
-            margin-top: 30px;
-            color: white;
-        }
-
-        .tips-section h2 {
-            font-size: 1.8em;
-            margin-bottom: 25px;
-            text-align: center;
-        }
-
-        .tips-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 20px;
-        }
-
-        .tip-card {
-            background: rgba(255,255,255,0.2);
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.95);
             backdrop-filter: blur(10px);
-            border-radius: 15px;
-            padding: 25px;
-        }
-
-        .tip-card h3 {
-            font-size: 1.2em;
-            margin-bottom: 10px;
-        }
-
-        .tip-card p {
-            opacity: 0.9;
-            line-height: 1.7;
-        }
-
-        footer {
-            text-align: center;
-            padding: 40px;
-            color: white;
-            opacity: 0.8;
-        }
-
-        footer a {
-            color: #fee140;
-            text-decoration: none;
-        }
-
-        @media (max-width: 768px) {
-            header h1 {
-                font-size: 2em;
-            }
-
-            .category-header h2 {
-                font-size: 1.4em;
-            }
-
-            .projects {
-                padding: 20px;
-            }
-
-            .project-meta {
-                flex-direction: column;
-                gap: 10px;
-            }
         }
     </style>
 </head>
-<body>
-    <div class="container">
-        <header>
-            <h1>2026年高客单价副业赚钱攻略</h1>
-            <p>精选小红书热门赚钱项目，业余时间也能实现高收入</p>
-            <div class="update-time">更新时间：2026年3月23日</div>
-        </header>
-
-        <div class="category">
-            <div class="category-header">
-                <h2><span class="icon">💼</span>知识付费与咨询服务</h2>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="gradient-bg text-white py-12 px-4">
+        <div class="max-w-6xl mx-auto text-center">
+            <div class="animate-float mb-4">
+                <i class="fas fa-coins text-6xl opacity-80"></i>
             </div>
-            <div class="projects">
-                <div class="project-card">
-                    <div class="project-title">
-                        商业咨询顾问
-                        <span class="tag high-value">高客单</span>
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">2026年高客单价副业赚钱攻略</h1>
+            <p class="text-xl opacity-90 mb-2">精选小红书热门赚钱项目，业余时间也能实现高收入</p>
+            <div class="inline-block bg-white/20 backdrop-blur-sm rounded-full px-6 py-2 mt-4">
+                <i class="far fa-clock mr-2"></i>更新时间：2026年3月23日
+            </div>
+        </div>
+    </header>
+
+    <!-- Stats Overview -->
+    <section class="max-w-6xl mx-auto px-4 -mt-8">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div class="glass-effect rounded-xl p-6 text-center card-hover shadow-lg">
+                <div class="text-3xl font-bold text-purple-600">15+</div>
+                <div class="text-gray-600 text-sm mt-1">精选项目</div>
+            </div>
+            <div class="glass-effect rounded-xl p-6 text-center card-hover shadow-lg">
+                <div class="text-3xl font-bold text-pink-600">5</div>
+                <div class="text-gray-600 text-sm mt-1">大类别</div>
+            </div>
+            <div class="glass-effect rounded-xl p-6 text-center card-hover shadow-lg">
+                <div class="text-3xl font-bold text-blue-600">500+</div>
+                <div class="text-gray-600 text-sm mt-1">最高时薪</div>
+            </div>
+            <div class="glass-effect rounded-xl p-6 text-center card-hover shadow-lg">
+                <div class="text-3xl font-bold text-green-600">0</div>
+                <div class="text-gray-600 text-sm mt-1">门槛项目</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category 1: 知识付费与咨询服务 -->
+    <section class="max-w-6xl mx-auto px-4 py-12">
+        <div class="flex items-center mb-8">
+            <div class="w-12 h-12 gradient-bg-2 rounded-xl flex items-center justify-center text-white text-2xl mr-4">
+                <i class="fas fa-briefcase"></i>
+            </div>
+            <div>
+                <h2 class="text-2xl font-bold text-gray-800">知识付费与咨询服务</h2>
+                <p class="text-gray-500">利用专业知识变现，客单价最高的赛道</p>
+            </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- 商业咨询顾问 -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover project-card">
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="font-bold text-lg text-gray-800">商业咨询顾问</h3>
+                        <span class="income-badge text-white text-xs px-3 py-1 rounded-full">高客单</span>
                     </div>
-                    <div class="project-desc">
+                    <p class="text-gray-600 text-sm mb-4 line-clamp-3">
                         利用自身专业知识为企业或个人提供商业咨询服务。可以是战略规划、运营优化、市场分析等方向。通过小红书等平台建立专业形象，吸引潜在客户。
-                    </div>
-                    <div class="project-meta">
-                        <div class="meta-item">
-                            <span class="label">客单价：</span>
-                            <span class="value">500-5000元/小时</span>
+                    </p>
+                    <div class="space-y-2">
+                        <div class="flex items-center text-sm">
+                            <i class="fas fa-yen-sign text-green-500 w-5"></i>
+                            <span class="text-gray-600">客单价：</span>
+                            <span class="font-bold text-purple-600 ml-1">500-5000元/小时</span>
                         </div>
-                        <div class="meta-item">
-                            <span class="label">时间投入：</span>
-                            <span class="value">灵活安排</span>
+                        <div class="flex items-center text-sm">
+                            <i class="far fa-clock text-blue-500 w-5"></i>
+                            <span class="text-gray-600">时间：</span>
+                            <span class="font-medium ml-1">灵活安排</span>
                         </div>
-                        <div class="meta-item">
-                            <span class="label">门槛：</span>
-                            <span class="value">需要专业背景</span>
+                        <div class="flex items-center text-sm">
+                            <i class="fas fa-signal text-orange-500 w-5"></i>
+                            <span class="text-gray-600">门槛：</span>
+                            <span class="font-medium ml-1">需要专业背景</span>
                         </div>
                     </div>
                 </div>
+            </div>
 
-                <div class="project-card">
-                    <div class="project-title">
-                        ESG咨询顾问
-                        <span class="tag high-value">高客单</span>
-                        <span class="tag">热门</span>
+            <!-- ESG咨询顾问 -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover project-card">
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="font-bold text-lg text-gray-800">ESG咨询顾问</h3>
+                        <div class="flex gap-1">
+                            <span class="income-badge text-white text-xs px-2 py-1 rounded-full">高客单</span>
+                            <span class="bg-blue-500 text-white text-xs px-2 py-1 rounded-full">热门</span>
+                        </div>
                     </div>
-                    <div class="project-desc">
+                    <p class="text-gray-600 text-sm mb-4 line-clamp-3">
                         随着企业ESG（环境、社会、治理）需求增长，ESG咨询成为新兴高薪领域。帮助企业制定可持续发展战略、编制ESG报告等。
-                    </div>
-                    <div class="project-meta">
-                        <div class="meta-item">
-                            <span class="label">客单价：</span>
-                            <span class="value">1000-10000元/项目</span>
+                    </p>
+                    <div class="space-y-2">
+                        <div class="flex items-center text-sm">
+                            <i class="fas fa-yen-sign text-green-500 w-5"></i>
+                            <span class="text-gray-600">客单价：</span>
+                            <span class="font-bold text-purple-600 ml-1">1000-10000元/项目</span>
                         </div>
-                        <div class="meta-item">
-                            <span class="label">时间投入：</span>
-                            <span class="value">项目制</span>
+                        <div class="flex items-center text-sm">
+                            <i class="far fa-clock text-blue-500 w-5"></i>
+                            <span class="text-gray-600">时间：</span>
+                            <span class="font-medium ml-1">项目制</span>
                         </div>
-                        <div class="meta-item">
-                            <span class="label">门槛：</span>
-                            <span class="value">需相关认证</span>
+                        <div class="flex items-center text-sm">
+                            <i class="fas fa-signal text-orange-500 w-5"></i>
+                            <span class="text-gray-600">门槛：</span>
+                            <span class="font-medium ml-1">需相关认证</span>
                         </div>
                     </div>
                 </div>
+            </div>
 
-                <div class="project-card">
-                    <div class="project-title">
-                        线上心理咨询师
-                        <span class="tag high-value">高客单</span>
+            <!-- 线上心理咨询师 -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover project-card">
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="font-bold text-lg text-gray-800">线上心理咨询师</h3>
+                        <span class="income-badge text-white text-xs px-3 py-1 rounded-full">高客单</span>
                     </div>
-                    <div class="project-desc">
+                    <p class="text-gray-600 text-sm mb-4 line-clamp-3">
                         通过线上平台提供心理咨询服务。现代人心理压力大，心理咨询需求持续增长。可在专业平台接单，或通过自媒体获客。
-                    </div>
-                    <div class="project-meta">
-                        <div class="meta-item">
-                            <span class="label">客单价：</span>
-                            <span class="value">200-800元/小时</span>
+                    </p>
+                    <div class="space-y-2">
+                        <div class="flex items-center text-sm">
+                            <i class="fas fa-yen-sign text-green-500 w-5"></i>
+                            <span class="text-gray-600">客单价：</span>
+                            <span class="font-bold text-purple-600 ml-1">200-800元/小时</span>
                         </div>
-                        <div class="meta-item">
-                            <span class="label">时间投入：</span>
-                            <span class="value">预约制</span>
+                        <div class="flex items-center text-sm">
+                            <i class="far fa-clock text-blue-500 w-5"></i>
+                            <span class="text-gray-600">时间：</span>
+                            <span class="font-medium ml-1">预约制</span>
                         </div>
-                        <div class="meta-item">
-                            <span class="label">门槛：</span>
-                            <span class="value">需心理学资质</span>
+                        <div class="flex items-center text-sm">
+                            <i class="fas fa-signal text-orange-500 w-5"></i>
+                            <span class="text-gray-600">门槛：</span>
+                            <span class="font-medium ml-1">需心理学资质</span>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
+    </section>
 
-        <div class="category">
-            <div class="category-header" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
-                <h2><span class="icon">📱</span>自媒体与个人IP</h2>
+    <!-- Category 2: 自媒体与个人IP -->
+    <section class="max-w-6xl mx-auto px-4 py-12 bg-white rounded-3xl shadow-sm mb-8">
+        <div class="flex items-center mb-8">
+            <div class="w-12 h-12 gradient-bg-3 rounded-xl flex items-center justify-center text-white text-2xl mr-4">
+                <i class="fas fa-mobile-alt"></i>
             </div>
-            <div class="projects">
-                <div class="project-card">
-                    <div class="project-title">
-                        小红书博主变现
-                        <span class="tag high-value">高客单</span>
-                        <span class="tag beginner">新手友好</span>
+            <div>
+                <h2 class="text-2xl font-bold text-gray-800">自媒体与个人IP</h2>
+                <p class="text-gray-500">打造个人品牌，实现多元变现</p>
+            </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- 小红书博主变现 -->
+            <div class="bg-gray-50 rounded-xl shadow-md overflow-hidden card-hover project-card border border-gray-100">
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="font-bold text-lg text-gray-800">小红书博主变现</h3>
+                        <div class="flex gap-1">
+                            <span class="income-badge text-white text-xs px-2 py-1 rounded-full">高客单</span>
+                            <span class="bg-green-500 text-white text-xs px-2 py-1 rounded-full">新手友好</span>
+                        </div>
                     </div>
-                    <div class="project-desc">
+                    <p class="text-gray-600 text-sm mb-4 line-clamp-3">
                         打造个人IP，通过内容创作实现多元变现。包括品牌广告、带货佣金、知识付费、私域引流等。2026年短视频和图文内容仍是风口。
-                    </div>
-                    <div class="project-meta">
-                        <div class="meta-item">
-                            <span class="label">客单价：</span>
-                            <span class="value">1000-50000元/条广告</span>
+                    </p>
+                    <div class="space-y-2">
+                        <div class="flex items-center text-sm">
+                            <i class="fas fa-yen-sign text-green-500 w-5"></i>
+                            <span class="text-gray-600">客单价：</span>
+                            <span class="font-bold text-purple-600 ml-1">1000-50000元/条广告</span>
                         </div>
-                        <div class="meta-item">
-                            <span class="label">时间投入：</span>
-                            <span class="value">每天2-4小时</span>
+                        <div class="flex items-center text-sm">
+                            <i class="far fa-clock text-blue-500 w-5"></i>
+                            <span class="text-gray-600">时间：</span>
+                            <span class="font-medium ml-1">每天2-4小时</span>
                         </div>
-                        <div class="meta-item">
-                            <span class="label">门槛：</span>
-                            <span class="value">内容创作能力</span>
+                        <div class="flex items-center text-sm">
+                            <i class="fas fa-signal text-orange-500 w-5"></i>
+                            <span class="text-gray-600">门槛：</span>
+                            <span class="font-medium ml-1">内容创作能力</span>
                         </div>
                     </div>
                 </div>
+            </div>
 
-                <div class="project-card">
-                    <div class="project-title">
-                        视频号橱窗带货
-                        <span class="tag high-value">高客单</span>
-                        <span class="tag">红利期</span>
+            <!-- 视频号橱窗带货 -->
+            <div class="bg-gray-50 rounded-xl shadow-md overflow-hidden card-hover project-card border border-gray-100">
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="font-bold text-lg text-gray-800">视频号橱窗带货</h3>
+                        <div class="flex gap-1">
+                            <span class="income-badge text-white text-xs px-2 py-1 rounded-full">高客单</span>
+                            <span class="bg-purple-500 text-white text-xs px-2 py-1 rounded-full">红利期</span>
+                        </div>
                     </div>
-                    <div class="project-desc">
+                    <p class="text-gray-600 text-sm mb-4 line-clamp-3">
                         微信视频号橱窗带货成为2026年新风口。利用微信生态优势，通过短视频+直播+橱窗的方式带货，佣金比例高，转化效果好。
-                    </div>
-                    <div class="project-meta">
-                        <div class="meta-item">
-                            <span class="label">客单价：</span>
-                            <span class="value">佣金10%-50%</span>
+                    </p>
+                    <div class="space-y-2">
+                        <div class="flex items-center text-sm">
+                            <i class="fas fa-yen-sign text-green-500 w-5"></i>
+                            <span class="text-gray-600">客单价：</span>
+                            <span class="font-bold text-purple-600 ml-1">佣金10%-50%</span>
                         </div>
-                        <div class="meta-item">
-                            <span class="label">时间投入：</span>
-                            <span class="value">每天3-5小时</span>
+                        <div class="flex items-center text-sm">
+                            <i class="far fa-clock text-blue-500 w-5"></i>
+                            <span class="text-gray-600">时间：</span>
+                            <span class="font-medium ml-1">每天3-5小时</span>
                         </div>
-                        <div class="meta-item">
-                            <span class="label">门槛：</span>
-                            <span class="value">较低</span>
+                        <div class="flex items-center text-sm">
+                            <i class="fas fa-signal text-green-500 w-5"></i>
+                            <span class="text-gray-600">门槛：</span>
+                            <span class="font-medium ml-1">较低</span>
                         </div>
                     </div>
                 </div>
+            </div>
 
-                <div class="project-card">
-                    <div class="project-title">
-                        Vlog内容创作
-                        <span class="tag high-value">高客单</span>
+            <!-- Vlog内容创作 -->
+            <div class="bg-gray-50 rounded-xl shadow-md overflow-hidden card-hover project-card border border-gray-100">
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="font-bold text-lg text-gray-800">Vlog内容创作</h3>
+                        <span class="income-badge text-white text-xs px-3 py-1 rounded-full">高客单</span>
                     </div>
-                    <div class="project-desc">
+                    <p class="text-gray-600 text-sm mb-4 line-clamp-3">
                         一条优质Vlog视频可赚1万+。通过记录生活方式、旅行、美食等内容吸引粉丝，接品牌合作、带货变现。女生在Vlog领域有天然优势。
-                    </div>
-                    <div class="project-meta">
-                        <div class="meta-item">
-                            <span class="label">客单价：</span>
-                            <span class="value">5000-50000元/条</span>
+                    </p>
+                    <div class="space-y-2">
+                        <div class="flex items-center text-sm">
+                            <i class="fas fa-yen-sign text-green-500 w-5"></i>
+                            <span class="text-gray-600">客单价：</span>
+                            <span class="font-bold text-purple-600 ml-1">5000-50000元/条</span>
                         </div>
-                        <div class="meta-item">
-                            <span class="label">时间投入：</span>
-                            <span class="value">每周3-5条</span>
+                        <div class="flex items-center text-sm">
+                            <i class="far fa-clock text-blue-500 w-5"></i>
+                            <span class="text-gray-600">时间：</span>
+                            <span class="font-medium ml-1">每周3-5条</span>
                         </div>
-                        <div class="meta-item">
-                            <span class="label">门槛：</span>
-                            <span class="value">拍摄剪辑能力</span>
+                        <div class="flex items-center text-sm">
+                            <i class="fas fa-signal text-orange-500 w-5"></i>
+                            <span class="text-gray-600">门槛：</span>
+                            <span class="font-medium ml-1">拍摄剪辑能力</span>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
+    </section>
 
-        <div class="category">
-            <div class="category-header" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
-                <h2><span class="icon">🛒</span>电商与外贸</h2>
+    <!-- Category 3: 电商与外贸 -->
+    <section class="max-w-6xl mx-auto px-4 py-12">
+        <div class="flex items-center mb-8">
+            <div class="w-12 h-12 gradient-bg-4 rounded-xl flex items-center justify-center text-white text-2xl mr-4">
+                <i class="fas fa-shopping-cart"></i>
             </div>
-            <div class="projects">
-                <div class="project-card">
-                    <div class="project-title">
-                        跨境电商
-                        <span class="tag high-value">高客单</span>
-                        <span class="tag">2026风口</span>
+            <div>
+                <h2 class="text-2xl font-bold text-gray-800">电商与外贸</h2>
+                <p class="text-gray-500">2026年外贸仍是普通人暴富的机会</p>
+            </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- 跨境电商 -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover project-card">
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="font-bold text-lg text-gray-800">跨境电商</h3>
+                        <div class="flex gap-1">
+                            <span class="income-badge text-white text-xs px-2 py-1 rounded-full">高客单</span>
+                            <span class="bg-red-500 text-white text-xs px-2 py-1 rounded-full">2026风口</span>
+                        </div>
                     </div>
-                    <div class="project-desc">
+                    <p class="text-gray-600 text-sm mb-4 line-clamp-3">
                         2026年外贸仍是普通人暴富的机会。通过亚马逊、TikTok Shop、独立站等平台销售产品。选择高利润、低竞争品类，单件利润可达数百元。
-                    </div>
-                    <div class="project-meta">
-                        <div class="meta-item">
-                            <span class="label">客单价：</span>
-                            <span class="value">单品利润50-500元</span>
+                    </p>
+                    <div class="space-y-2">
+                        <div class="flex items-center text-sm">
+                            <i class="fas fa-yen-sign text-green-500 w-5"></i>
+                            <span class="text-gray-600">客单价：</span>
+                            <span class="font-bold text-purple-600 ml-1">单品利润50-500元</span>
                         </div>
-                        <div class="meta-item">
-                            <span class="label">时间投入：</span>
-                            <span class="value">每天2-3小时</span>
+                        <div class="flex items-center text-sm">
+                            <i class="far fa-clock text-blue-500 w-5"></i>
+                            <span class="text-gray-600">时间：</span>
+                            <span class="font-medium ml-1">每天2-3小时</span>
                         </div>
-                        <div class="meta-item">
-                            <span class="label">门槛：</span>
-                            <span class="value">需启动资金</span>
+                        <div class="flex items-center text-sm">
+                            <i class="fas fa-signal text-orange-500 w-5"></i>
+                            <span class="text-gray-600">门槛：</span>
+                            <span class="font-medium ml-1">需启动资金</span>
                         </div>
                     </div>
                 </div>
+            </div>
 
-                <div class="project-card">
-                    <div class="project-title">
-                        闲鱼电商
-                        <span class="tag beginner">新手友好</span>
+            <!-- 闲鱼电商 -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover project-card">
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="font-bold text-lg text-gray-800">闲鱼电商</h3>
+                        <span class="bg-green-500 text-white text-xs px-3 py-1 rounded-full">新手友好</span>
                     </div>
-                    <div class="project-desc">
+                    <p class="text-gray-600 text-sm mb-4 line-clamp-3">
                         利用闲鱼平台进行无货源电商。通过信息差赚取差价，无需囤货。有人通过闲鱼副业月收入7万+，关键是选品和运营技巧。
-                    </div>
-                    <div class="project-meta">
-                        <div class="meta-item">
-                            <span class="label">客单价：</span>
-                            <span class="value">单品利润20-200元</span>
+                    </p>
+                    <div class="space-y-2">
+                        <div class="flex items-center text-sm">
+                            <i class="fas fa-yen-sign text-green-500 w-5"></i>
+                            <span class="text-gray-600">客单价：</span>
+                            <span class="font-bold text-purple-600 ml-1">单品利润20-200元</span>
                         </div>
-                        <div class="meta-item">
-                            <span class="label">时间投入：</span>
-                            <span class="value">每天1-2小时</span>
+                        <div class="flex items-center text-sm">
+                            <i class="far fa-clock text-blue-500 w-5"></i>
+                            <span class="text-gray-600">时间：</span>
+                            <span class="font-medium ml-1">每天1-2小时</span>
                         </div>
-                        <div class="meta-item">
-                            <span class="label">门槛：</span>
-                            <span class="value">极低</span>
+                        <div class="flex items-center text-sm">
+                            <i class="fas fa-signal text-green-500 w-5"></i>
+                            <span class="text-gray-600">门槛：</span>
+                            <span class="font-medium ml-1">极低</span>
                         </div>
                     </div>
                 </div>
+            </div>
 
-                <div class="project-card">
-                    <div class="project-title">
-                        高客单价产品电商
-                        <span class="tag high-value">高客单</span>
+            <!-- 高客单价产品电商 -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover project-card">
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="font-bold text-lg text-gray-800">高客单价产品电商</h3>
+                        <span class="income-badge text-white text-xs px-3 py-1 rounded-full">高客单</span>
                     </div>
-                    <div class="project-desc">
+                    <p class="text-gray-600 text-sm mb-4 line-clamp-3">
                         专注于销售高客单价、高利润产品。如珠宝首饰、数码产品、奢侈品等。虽然订单量少，但单笔利润可观，运营压力小。
-                    </div>
-                    <div class="project-meta">
-                        <div class="meta-item">
-                            <span class="label">客单价：</span>
-                            <span class="value">单品利润500-5000元</span>
+                    </p>
+                    <div class="space-y-2">
+                        <div class="flex items-center text-sm">
+                            <i class="fas fa-yen-sign text-green-500 w-5"></i>
+                            <span class="text-gray-600">客单价：</span>
+                            <span class="font-bold text-purple-600 ml-1">单品利润500-5000元</span>
                         </div>
-                        <div class="meta-item">
-                            <span class="label">时间投入：</span>
-                            <span class="value">灵活</span>
+                        <div class="flex items-center text-sm">
+                            <i class="far fa-clock text-blue-500 w-5"></i>
+                            <span class="text-gray-600">时间：</span>
+                            <span class="font-medium ml-1">灵活</span>
                         </div>
-                        <div class="meta-item">
-                            <span class="label">门槛：</span>
-                            <span class="value">需货源渠道</span>
+                        <div class="flex items-center text-sm">
+                            <i class="fas fa-signal text-orange-500 w-5"></i>
+                            <span class="text-gray-600">门槛：</span>
+                            <span class="font-medium ml-1">需货源渠道</span>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
+    </section>
 
-        <div class="category">
-            <div class="category-header" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
-                <h2><span class="icon">✍️</span>内容创作与写作</h2>
+    <!-- Category 4: 内容创作与写作 -->
+    <section class="max-w-6xl mx-auto px-4 py-12 bg-white rounded-3xl shadow-sm mb-8">
+        <div class="flex items-center mb-8">
+            <div class="w-12 h-12 gradient-bg-5 rounded-xl flex items-center justify-center text-white text-2xl mr-4">
+                <i class="fas fa-pen-fancy"></i>
             </div>
-            <div class="projects">
-                <div class="project-card">
-                    <div class="project-title">
-                        抄书变现
-                        <span class="tag beginner">新手友好</span>
+            <div>
+                <h2 class="text-2xl font-bold text-gray-800">内容创作与写作</h2>
+                <p class="text-gray-500">文字变现，门槛低但需坚持</p>
+            </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6">
+            <!-- 抄书变现 -->
+            <div class="bg-gray-50 rounded-xl shadow-md overflow-hidden card-hover project-card border border-gray-100">
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="font-bold text-lg text-gray-800">抄书变现</h3>
+                        <span class="bg-green-500 text-white text-xs px-3 py-1 rounded-full">新手友好</span>
                     </div>
-                    <div class="project-desc">
+                    <p class="text-gray-600 text-sm mb-4">
                         通过抄写书籍内容、整理读书笔记在平台发布变现。有人坚持两年，月入过万。适合喜欢阅读、写字的人，门槛低但需坚持。
-                    </div>
-                    <div class="project-meta">
-                        <div class="meta-item">
-                            <span class="label">客单价：</span>
-                            <span class="value">月收入5000-20000元</span>
+                    </p>
+                    <div class="space-y-2">
+                        <div class="flex items-center text-sm">
+                            <i class="fas fa-yen-sign text-green-500 w-5"></i>
+                            <span class="text-gray-600">客单价：</span>
+                            <span class="font-bold text-purple-600 ml-1">月收入5000-20000元</span>
                         </div>
-                        <div class="meta-item">
-                            <span class="label">时间投入：</span>
-                            <span class="value">每天1-2小时</span>
+                        <div class="flex items-center text-sm">
+                            <i class="far fa-clock text-blue-500 w-5"></i>
+                            <span class="text-gray-600">时间：</span>
+                            <span class="font-medium ml-1">每天1-2小时</span>
                         </div>
-                        <div class="meta-item">
-                            <span class="label">门槛：</span>
-                            <span class="value">极低</span>
+                        <div class="flex items-center text-sm">
+                            <i class="fas fa-signal text-green-500 w-5"></i>
+                            <span class="text-gray-600">门槛：</span>
+                            <span class="font-medium ml-1">极低</span>
                         </div>
                     </div>
                 </div>
+            </div>
 
-                <div class="project-card">
-                    <div class="project-title">
-                        自由撰稿人
-                        <span class="tag high-value">高客单</span>
+            <!-- 自由撰稿人 -->
+            <div class="bg-gray-50 rounded-xl shadow-md overflow-hidden card-hover project-card border border-gray-100">
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="font-bold text-lg text-gray-800">自由撰稿人</h3>
+                        <span class="income-badge text-white text-xs px-3 py-1 rounded-full">高客单</span>
                     </div>
-                    <div class="project-desc">
+                    <p class="text-gray-600 text-sm mb-4">
                         为企业、媒体、自媒体提供撰稿服务。包括公众号文章、品牌文案、新闻稿等。资深撰稿人单篇收费可达数千元。
-                    </div>
-                    <div class="project-meta">
-                        <div class="meta-item">
-                            <span class="label">客单价：</span>
-                            <span class="value">500-5000元/篇</span>
+                    </p>
+                    <div class="space-y-2">
+                        <div class="flex items-center text-sm">
+                            <i class="fas fa-yen-sign text-green-500 w-5"></i>
+                            <span class="text-gray-600">客单价：</span>
+                            <span class="font-bold text-purple-600 ml-1">500-5000元/篇</span>
                         </div>
-                        <div class="meta-item">
-                            <span class="label">时间投入：</span>
-                            <span class="value">项目制</span>
+                        <div class="flex items-center text-sm">
+                            <i class="far fa-clock text-blue-500 w-5"></i>
+                            <span class="text-gray-600">时间：</span>
+                            <span class="font-medium ml-1">项目制</span>
                         </div>
-                        <div class="meta-item">
-                            <span class="label">门槛：</span>
-                            <span class="value">写作能力</span>
+                        <div class="flex items-center text-sm">
+                            <i class="fas fa-signal text-orange-500 w-5"></i>
+                            <span class="text-gray-600">门槛：</span>
+                            <span class="font-medium ml-1">写作能力</span>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
+    </section>
 
-        <div class="category">
-            <div class="category-header" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%); color: #333;">
-                <h2><span class="icon">🎯</span>技能服务类</h2>
+    <!-- Category 5: 技能服务类 -->
+    <section class="max-w-6xl mx-auto px-4 py-12">
+        <div class="flex items-center mb-8">
+            <div class="w-12 h-12 gradient-bg rounded-xl flex items-center justify-center text-white text-2xl mr-4">
+                <i class="fas fa-tools"></i>
             </div>
-            <div class="projects">
-                <div class="project-card">
-                    <div class="project-title">
-                        电脑直播助手
-                        <span class="tag beginner">新手友好</span>
+            <div>
+                <h2 class="text-2xl font-bold text-gray-800">技能服务类</h2>
+                <p class="text-gray-500">利用技能接单，时间灵活</p>
+            </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6">
+            <!-- 电脑直播助手 -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover project-card">
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="font-bold text-lg text-gray-800">电脑直播助手</h3>
+                        <span class="bg-green-500 text-white text-xs px-3 py-1 rounded-full">新手友好</span>
                     </div>
-                    <div class="project-desc">
+                    <p class="text-gray-600 text-sm mb-4">
                         为主播提供直播技术支持，包括画面调试、弹幕管理、场控等。随着直播行业成熟，专业直播助手需求量大，时薪可观。
-                    </div>
-                    <div class="project-meta">
-                        <div class="meta-item">
-                            <span class="label">客单价：</span>
-                            <span class="value">100-500元/场</span>
+                    </p>
+                    <div class="space-y-2">
+                        <div class="flex items-center text-sm">
+                            <i class="fas fa-yen-sign text-green-500 w-5"></i>
+                            <span class="text-gray-600">客单价：</span>
+                            <span class="font-bold text-purple-600 ml-1">100-500元/场</span>
                         </div>
-                        <div class="meta-item">
-                            <span class="label">时间投入：</span>
-                            <span class="value">按直播时长</span>
+                        <div class="flex items-center text-sm">
+                            <i class="far fa-clock text-blue-500 w-5"></i>
+                            <span class="text-gray-600">时间：</span>
+                            <span class="font-medium ml-1">按直播时长</span>
                         </div>
-                        <div class="meta-item">
-                            <span class="label">门槛：</span>
-                            <span class="value">技术操作能力</span>
+                        <div class="flex items-center text-sm">
+                            <i class="fas fa-signal text-orange-500 w-5"></i>
+                            <span class="text-gray-600">门槛：</span>
+                            <span class="font-medium ml-1">技术操作能力</span>
                         </div>
                     </div>
                 </div>
+            </div>
 
-                <div class="project-card">
-                    <div class="project-title">
-                        自由职业者平台接单
-                        <span class="tag high-value">高客单</span>
+            <!-- 自由职业者平台接单 -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover project-card">
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="font-bold text-lg text-gray-800">自由职业者平台接单</h3>
+                        <span class="income-badge text-white text-xs px-3 py-1 rounded-full">高客单</span>
                     </div>
-                    <div class="project-desc">
+                    <p class="text-gray-600 text-sm mb-4">
                         在猪八戒、一品威客、Upwork等平台接单。技能涵盖设计、编程、翻译、营销等。积累好评后可获得高客单价项目。
-                    </div>
-                    <div class="project-meta">
-                        <div class="meta-item">
-                            <span class="label">客单价：</span>
-                            <span class="value">500-20000元/项目</span>
+                    </p>
+                    <div class="space-y-2">
+                        <div class="flex items-center text-sm">
+                            <i class="fas fa-yen-sign text-green-500 w-5"></i>
+                            <span class="text-gray-600">客单价：</span>
+                            <span class="font-bold text-purple-600 ml-1">500-20000元/项目</span>
                         </div>
-                        <div class="meta-item">
-                            <span class="label">时间投入：</span>
-                            <span class="value">项目制</span>
+                        <div class="flex items-center text-sm">
+                            <i class="far fa-clock text-blue-500 w-5"></i>
+                            <span class="text-gray-600">时间：</span>
+                            <span class="font-medium ml-1">项目制</span>
                         </div>
-                        <div class="meta-item">
-                            <span class="label">门槛：</span>
-                            <span class="value">专业技能</span>
+                        <div class="flex items-center text-sm">
+                            <i class="fas fa-signal text-orange-500 w-5"></i>
+                            <span class="text-gray-600">门槛：</span>
+                            <span class="font-medium ml-1">专业技能</span>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
+    </section>
 
-        <div class="tips-section">
-            <h2>💡 副业成功关键建议</h2>
-            <div class="tips-grid">
-                <div class="tip-card">
-                    <h3>1. 选择高客单价赛道</h3>
-                    <p>不要只盯着小钱，选择客单价高的领域。同样的时间投入，高客单项目收益是普通项目的10倍以上。</p>
+    <!-- Tips Section -->
+    <section class="max-w-6xl mx-auto px-4 py-12 mb-12">
+        <div class="gradient-bg-5 rounded-3xl p-8 md:p-12 text-white">
+            <h2 class="text-3xl font-bold text-center mb-10">
+                <i class="fas fa-lightbulb mr-2"></i>副业成功关键建议
+            </h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white/20 backdrop-blur-sm rounded-xl p-6">
+                    <div class="flex items-center mb-3">
+                        <span class="w-8 h-8 bg-white text-pink-500 rounded-full flex items-center justify-center font-bold mr-3">1</span>
+                        <h3 class="font-bold text-lg">选择高客单价赛道</h3>
+                    </div>
+                    <p class="text-sm opacity-90">不要只盯着小钱，选择客单价高的领域。同样的时间投入，高客单项目收益是普通项目的10倍以上。</p>
                 </div>
-                <div class="tip-card">
-                    <h3>2. 建立个人IP</h3>
-                    <p>做个人IP不是发内容，是放大影响力。没有商业闭环的IP一文不值，要有明确的变现路径。</p>
+                <div class="bg-white/20 backdrop-blur-sm rounded-xl p-6">
+                    <div class="flex items-center mb-3">
+                        <span class="w-8 h-8 bg-white text-pink-500 rounded-full flex items-center justify-center font-bold mr-3">2</span>
+                        <h3 class="font-bold text-lg">建立个人IP</h3>
+                    </div>
+                    <p class="text-sm opacity-90">做个人IP不是发内容，是放大影响力。没有商业闭环的IP一文不值，要有明确的变现路径。</p>
                 </div>
-                <div class="tip-card">
-                    <h3>3. 专注一个领域</h3>
-                    <p>不要同时做太多项目，选择1-2个深耕。从新手到稳定变现需要经历4个阶段，坚持才能看到结果。</p>
+                <div class="bg-white/20 backdrop-blur-sm rounded-xl p-6">
+                    <div class="flex items-center mb-3">
+                        <span class="w-8 h-8 bg-white text-pink-500 rounded-full flex items-center justify-center font-bold mr-3">3</span>
+                        <h3 class="font-bold text-lg">专注一个领域</h3>
+                    </div>
+                    <p class="text-sm opacity-90">不要同时做太多项目，选择1-2个深耕。从新手到稳定变现需要经历4个阶段，坚持才能看到结果。</p>
                 </div>
-                <div class="tip-card">
-                    <h3>4. 利用业余时间</h3>
-                    <p>下班后2小时是黄金时间，很多人靠这段时间发展副业实现收入翻倍。关键是立即行动。</p>
+                <div class="bg-white/20 backdrop-blur-sm rounded-xl p-6">
+                    <div class="flex items-center mb-3">
+                        <span class="w-8 h-8 bg-white text-pink-500 rounded-full flex items-center justify-center font-bold mr-3">4</span>
+                        <h3 class="font-bold text-lg">利用业余时间</h3>
+                    </div>
+                    <p class="text-sm opacity-90">下班后2小时是黄金时间，很多人靠这段时间发展副业实现收入翻倍。关键是立即行动。</p>
                 </div>
-                <div class="tip-card">
-                    <h3>5. 把握2026风口</h3>
-                    <p>短视频、跨境电商、知识付费、AI应用仍是2026年最大风口。越早入局，竞争越小。</p>
+                <div class="bg-white/20 backdrop-blur-sm rounded-xl p-6">
+                    <div class="flex items-center mb-3">
+                        <span class="w-8 h-8 bg-white text-pink-500 rounded-full flex items-center justify-center font-bold mr-3">5</span>
+                        <h3 class="font-bold text-lg">把握2026风口</h3>
+                    </div>
+                    <p class="text-sm opacity-90">短视频、跨境电商、知识付费、AI应用仍是2026年最大风口。越早入局，竞争越小。</p>
                 </div>
-                <div class="tip-card">
-                    <h3>6. 建立多元收入</h3>
-                    <p>32岁3份收入才发现还是小💰好赚。不要把鸡蛋放一个篮子，建立3-5个收入来源最稳健。</p>
+                <div class="bg-white/20 backdrop-blur-sm rounded-xl p-6">
+                    <div class="flex items-center mb-3">
+                        <span class="w-8 h-8 bg-white text-pink-500 rounded-full flex items-center justify-center font-bold mr-3">6</span>
+                        <h3 class="font-bold text-lg">建立多元收入</h3>
+                    </div>
+                    <p class="text-sm opacity-90">32岁3份收入才发现还是小💰好赚。不要把鸡蛋放一个篮子，建立3-5个收入来源最稳健。</p>
                 </div>
             </div>
         </div>
+    </section>
 
-        <footer>
-            <p>本页面内容整理自小红书热门赚钱攻略</p>
-            <p style="margin-top: 10px;">数据更新时间：2026年3月23日 | 仅供参考，投资需谨慎</p>
-        </footer>
-    </div>
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8 px-4">
+        <div class="max-w-6xl mx-auto text-center">
+            <p class="mb-2">本页面内容整理自小红书热门赚钱攻略</p>
+            <p class="text-gray-400 text-sm">数据更新时间：2026年3月23日 | 仅供参考，投资需谨慎</p>
+            <div class="mt-4 flex justify-center space-x-4">
+                <a href="https://github.com/AbbyJL" target="_blank" class="text-gray-400 hover:text-white transition">
+                    <i class="fab fa-github text-xl"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
 </body>
 </html>
